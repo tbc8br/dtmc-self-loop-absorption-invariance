@@ -1,5 +1,7 @@
 # DTMC Self-Loop Absorption Invariance
 
+[![DOI](https://zenodo.org/badge/1258369197.svg)](https://doi.org/10.5281/zenodo.20559527)
+
 Companion Python/NumPy code for absorption-probability invariance under transient self-loop deformation in finite absorbing DTMCs.
 
 ## Mathematical Summary
@@ -50,7 +52,7 @@ python -m pytest
 
 ## Citation
 
-Please cite this repository using the metadata in `CITATION.cff`. A DOI can be added after an archived release.
+Please cite the archived v1.0.0 release using DOI `10.5281/zenodo.20559528` and the metadata in `CITATION.cff`.
 
 ## License
 
@@ -59,3 +61,4 @@ MIT License.
 ## Disclaimer
 
 This is research companion code, provided as-is. It is not intended to be a general-purpose Markov-chain package.
+
