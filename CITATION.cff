@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Companion code for absorption-probability invariance under transient self-loop deformation"
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Robinson
+    given-names: William
+repository-code: "https://github.com/tbc8br/dtmc-self-loop-absorption-invariance"
+license: MIT
+version: 1.0.0
+date-released: 2026-06-03
