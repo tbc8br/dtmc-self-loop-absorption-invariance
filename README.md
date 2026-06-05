@@ -61,4 +61,3 @@ MIT License.
 ## Disclaimer
 
 This is research companion code, provided as-is. It is not intended to be a general-purpose Markov-chain package.
-
